@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedas Mantap - Restoran Makanan Pedas Terbaik</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22></text></svg>">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <div class="dark-mode-toggle">
+        <button id="darkModeToggle">
+            <i class="fas fa-moon"></i>
+            <i class="fas fa-sun"></i>
+        </button>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">Pedas<span>Mantap</span></a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Beranda</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#best-seller" class="nav-link">Best Seller</a></li>
+                <li><a href="#gallery" class="nav-link">Galeri</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimoni</a></li>
+                <li><a href="#location" class="nav-link">Lokasi</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up">
+                <h1 class="hero-title">Pedas<span>Mantap</span></h1>
+                <h2 class="hero-subtitle">Rasa Pedas yang Bikin Nagih!</h2>
+                <p class="hero-description">Nikmati sensasi pedas level 1-5 dengan bahan baku segar dan bumbu rahasia yang telah kami racik sejak 2017.</p>
+                <a href="#menu" class="btn-hero">Lihat Menu</a>
+                <a href="#contact" class="btn-hero-outline">Pesan Sekarang</a>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+                <div class="hero-img-placeholder">
+                    <img src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Makanan Pedas">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Tentang <span>Kami</span></h2>
+                <p class="section-subtitle">Kenali lebih dekat restoran kami</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Interior Restoran">
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <h3>Restoran Pedas Mantap</h3>
+                    <p>Kami adalah restoran spesialis makanan pedas yang telah berdiri sejak tahun 2017. Berlokasi di Lamongan, Jawa Timur, kami menyajikan berbagai hidangan pedas dengan level yang dapat disesuaikan dengan selera Anda.</p>
+                    <p>Konsep kami adalah "Pedas Level" dimana setiap pelanggan dapat memilih tingkat kepedasan dari level 1 (paling rendah) hingga level 5 (paling ekstrem). Kami menggunakan cabai pilihan dan bumbu rahasia yang membuat setiap hidangan memiliki cita rasa yang unik dan tentunya membuat ketagihan.</p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <h4>Tahun Berdiri</h4>
+                                <p>2017</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Jam Buka</h4>
+                                <p>07.00 - 22.00 WIB</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Lokasi</h4>
+                                <p>Lamongan, Jawa Timur</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Menu <span>Kami</span></h2>
+                <p class="section-subtitle">Pilihan makanan dan minuman terbaik</p>
+            </div>
+            <div class="menu-filter" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="pedas">Makanan Pedas</button>
+                <button class="filter-btn" data-filter="minuman">Minuman</button>
+                <button class="filter-btn" data-filter="snack">Snack</button>
+            </div>
+            <div class="menu-items">
+                <!-- Item 1 -->
+                <div class="menu-item" data-category="pedas" data-aos="fade-up">
+                    <div class="menu-item-header">
+                        <h3>Ayam Geprek Level 1</h3>
+                        <span class="price">Rp 25.000</span>
+                    </div>
+                    <p>Ayam crispy dengan sambal level 1 (paling rendah). Cocok untuk pemula.</p>
+                    <div class="menu-tag">
+                        <span class="tag">Pedas</span>
+                        <span class="tag-level level-1">Level 1</span>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="menu-item" data-category="pedas" data-aos="fade-up">
+                    <div class="menu-item-header">
+                        <h3>Nasi Goreng Setan Level 3</h3>
+                        <span class="price">Rp 30.000</span>
+                    </div>
+                    <p>Nasi goreng dengan campuran cabai rawit dan saus pedas level 3.</p>
+                    <div class="menu-tag">
+                        <span class="tag">Pedas</span>
+                        <span class="tag-level level-3">Level 3</span>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="menu-item" data-category="pedas" data-aos="fade-up">
+                    <div class="menu-item-header">
+                        <h3>Mie Setan Level 5</h3>
+                        <span class="price">Rp 35.000</span>
+                    </div>
+                    <p>Mie dengan campuran 10 jenis cabai, hanya untuk yang berani!</p>
+                    <div class="menu-tag">
+                        <span class="tag">Pedas</span>
+                        <span class="tag-level level-5">Level 5</span>
+                        <span class="tag-bestseller">Best Seller</span>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="menu-item" data-category="pedas" data-aos="fade-up">
+                    <div class="menu-item-header">
+                        <h3>Seafood Pedas Level 2</h3>
+                        <span class="price">Rp 45.000</span>
+                    </div>
+                    <p>Cumi, udang, dan kerang dengan saus pedas level 2.</p>
+                    <div class="menu-tag">
+                        <span class="tag">Pedas</span>
+                        <span class="tag-level level-2">Level 2</span>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="menu-item" data-category="minuman" data-aos="fade-up">
+                    <div class="menu-item-header">
+                        <h3>Es Jeruk Segar</h3>
+                        <span class="price">Rp 12.000</span>
+                    </div>
+                    <p>Jeruk peras asli dengan es batu, cocok untuk netralisir pedas.</p>
+                    <div class="menu-tag">
+                        <span class="tag">Minuman</span>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="menu-item" data-category="minuman" data-aos="fade-up">
+                    <div class="menu-item-header">
+                        <h3>Es Teh Manis</h3>
+                        <span class="price">Rp 8.000</span>
+                    </div>
+                    <p>Teh manis dingin dengan es batu.</p>
+                    <div class="menu-tag">
+                        <span class="tag">Minuman</span>
+                    </div>
+                </div>
+                <!-- Item 7 -->
+                <div class="menu-item" data-category="snack" data-aos="fade-up">
+                    <div class="menu-item-header">
+                        <h3>Kentang Goreng</h3>
+                        <span class="price">Rp 15.000</span>
+                    </div>
+                    <p>Kentang goreng renyah dengan saus keju atau pedas.</p>
+                    <div class="menu-tag">
+                        <span class="tag">Snack</span>
+                    </div>
+                </div>
+                <!-- Item 8 -->
+                <div class="menu-item" data-category="snack" data-aos="fade-up">
+                    <div class="menu-item-header">
+                        <h3>Singkong Keju Pedas</h3>
+                        <span class="price">Rp 18.000</span>
+                    </div>
+                    <p>Singkong goreng dengan taburan keju dan bubuk cabai.</p>
+                    <div class="menu-tag">
+                        <span class="tag">Snack</span>
+                        <span class="tag">Pedas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Seller Section -->
+    <section class="best-seller" id="best-seller">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Menu <span>Best Seller</span></h2>
+                <p class="section-subtitle">Paling banyak dipesan pelanggan</p>
+            </div>
+            <div class="best-seller-items">
+                <!-- Item 1 -->
+                <div class="best-seller-item" data-aos="zoom-in">
+                    <div class="best-seller-img">
+                        <img src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Mie Setan Level 5">
+                    </div>
+                    <div class="best-seller-content">
+                        <h3>Mie Setan Level 5</h3>
+                        <p>Menu paling populer dengan tingkat kepedasan maksimal. Hanya untuk yang berani menghadapi tantangan!</p>
+                        <div class="best-seller-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.7 (1200+ pesanan)</span>
+                        </div>
+                        <div class="best-seller-price">Rp 35.000</div>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="best-seller-item" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="best-seller-img">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Ayam Geprek Level 3">
+                    </div>
+                    <div class="best-seller-content">
+                        <h3>Ayam Geprek Level 3</h3>
+                        <p>Ayam crispy dengan sambal pedas level 3 yang pas di lidah. Pilihan tepat untuk pecinta pedas menengah.</p>
+                        <div class="best-seller-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.9 (950+ pesanan)</span>
+                        </div>
+                        <div class="best-seller-price">Rp 28.000</div>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="best-seller-item" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="best-seller-img">
+                        <img src="https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Seafood Pedas Level 4">
+                    </div>
+                    <div class="best-seller-content">
+                        <h3>Seafood Pedas Level 4</h3>
+                        <p>Cumi, udang, dan kerang segar dengan saus pedas level 4. Kombinasi seafood dan pedas yang sempurna.</p>
+                        <div class="best-seller-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.5 (800+ pesanan)</span>
+                        </div>
+                        <div class="best-seller-price">Rp 48.000</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Galeri <span>Kami</span></h2>
+                <p class="section-subtitle">Foto-foto hidangan dan suasana restoran</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Ayam Geprek">
+                    <div class="gallery-overlay">
+                        <p>Ayam Geprek</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="50">
+                    <img src="https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Seafood Pedas">
+                    <div class="gallery-overlay">
+                        <p>Seafood Pedas</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Suasana Restoran">
+                    <div class="gallery-overlay">
+                        <p>Suasana Restoran</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="150">
+                    <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Nasi Goreng Setan">
+                    <div class="gallery-overlay">
+                        <p>Nasi Goreng Setan</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Makanan Penutup">
+                    <div class="gallery-overlay">
+                        <p>Makanan Penutup</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="250">
+                    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Minuman Segar">
+                    <div class="gallery-overlay">
+                        <p>Minuman Segar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Testimoni <span>Pelanggan</span></h2>
+                <p class="section-subtitle">Apa kata pelanggan tentang kami</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-item" data-aos="fade-up">
+                    <div class="testimonial-content">
+                        <p>"Mie Setan Level 5 beneran nendang! Pedasnya bikin nagih, tapi tetap enak. Saya sudah coba level 1 sampai 5, semuanya mantap!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer">
+                        <div>
+                            <h4>Budi Santoso</h4>
+                            <p>Pelanggan Setia</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-content">
+                        <p>"Ayam geprek level 3 favorit saya. Pedasnya pas, ayamnya crispy, harganya juga terjangkau. Sudah berkali-kali order di sini."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer">
+                        <div>
+                            <h4>Sari Dewi</h4>
+                            <p>Mahasiswa</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-content">
+                        <p>"Tempatnya nyaman, pelayanannya ramah, dan yang paling penting makanannya enak! Seafood pedas level 4 recommended banget!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Customer">
+                        <div>
+                            <h4>Agus Prasetyo</h4>
+                            <p>Karyawan Swasta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Lokasi <span>Kami</span></h2>
+                <p class="section-subtitle">Kunjungi restoran kami</p>
+            </div>
+            <div class="location-content">
+                <div class="location-info" data-aos="fade-right">
+                    <h3>Pedas Mantap Restoran</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Jl. Raya Mantup No. 123, Lamongan, Jawa Timur</p>
+                    <p><i class="fas fa-clock"></i> Buka setiap hari: 07.00 - 22.00 WIB</p>
+                    <p><i class="fas fa-phone"></i> Telepon: (0322) 123456</p>
+                    <!-- PERUBAHAN DI SINI: Nomor WhatsApp format internasional -->
+                    <p><i class="fab fa-whatsapp"></i> WhatsApp: <span id="whatsapp-number">6283105817415</span></p>
+                    <p><i class="fas fa-envelope"></i> Email: info@pedasmantap.com</p>
+                    
+                    <div class="location-cta">
+                        <a href="#" class="btn-location" id="whatsapp-btn">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </a>
+                        <a href="#contact" class="btn-location-outline">
+                            <i class="fas fa-envelope"></i> Hubungi Kami
+                        </a>
+                    </div>
+                </div>
+                <div class="location-map" data-aos="fade-left">
+                    <div class="map-container">
+                        <!-- Google Maps Embed -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.715579246885!2d112.35279697494054!3d-7.268722392730198!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e78125f9d8f85c1%3A0xc01c10d66f5a9c13!2sMantup%2C%20Kec.%20Mantup%2C%20Kabupaten%20Lamongan%2C%20Jawa%20Timur!5e0!3m2!1sid!2sid!4v1689178254785!5m2!1sid!2sid" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Hubungi <span>Kami</span></h2>
+                <p class="section-subtitle">Kirim pesan untuk reservasi atau pertanyaan</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Informasi Kontak</h3>
+                    <p>Jangan ragu untuk menghubungi kami untuk reservasi, pertanyaan, atau umpan balik tentang pengalaman Anda di restoran kami.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Alamat</h4>
+                                <p>Jl. Raya Mantup No. 123, Lamongan, Jawa Timur</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Telepon</h4>
+                                <p>(0322) 123456</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <!-- PERUBAHAN DI SINI: Nomor WhatsApp format internasional -->
+                                <p>6283105817415</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@pedasmantap.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form" data-aos="fade-left">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Nomor Telepon</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subjek</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Pedas<span>Mantap</span></h3>
+                    <p>Restoran spesialis makanan pedas dengan level 1-5. Nikmati sensasi pedas yang bikin nagih dengan bahan baku segar dan bumbu rahasia.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Menu Cepat</h3>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#best-seller">Best Seller</a></li>
+                        <li><a href="#gallery">Galeri</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Informasi</h3>
+                    <ul>
+                        <li><a href="#testimonials">Testimoni</a></li>
+                        <li><a href="#location">Lokasi</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Jam Buka</h3>
+                    <ul>
+                        <li><strong>Setiap Hari:</strong> 07.00 - 22.00 WIB</li>
+                        <li><strong>Weekend:</strong> 07.00 - 23.00 WIB</li>
+                    </ul>
+                    <p>Reservasi untuk kelompok besar disarankan untuk menghubungi kami terlebih dahulu.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Pedas Mantap Restoran. Semua hak dilindungi. | Dibuat dengan <i class="fas fa-heart"></i> di Lamongan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="#" class="whatsapp-float" id="whatsapp-float-btn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
